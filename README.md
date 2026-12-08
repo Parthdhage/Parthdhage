@@ -18,6 +18,14 @@ I'm a **Computer Engineering graduate from Pune, India**, focused on **Python de
 - ⚡ **Team VARCAS**, electrical and control systems · **Mar 2025–Mar 2026** · integration, simulation, testing and a public team website
 - 🔭 Currently developing **AI-Based Data Analyst**, including LLM-based function selection
 
+### Featured case studies
+
+- [**Emotion Detection**](https://parth-website-tau.vercel.app/projects/emotion) · Try the browser classifier and inspect its validation results.
+- [**AI-Based Data Analyst**](https://parth-website-tau.vercel.app/projects/analyst) · See how CSV upload, profiling and aggregation fit together.
+- [**Axlemetry**](https://parth-website-tau.vercel.app/projects/axlemetry) · Explore a linked vehicle calculator and its documented checks.
+
+[Download my one-page résumé](https://parth-website-tau.vercel.app/assets/Parth_Dhage_Resume.pdf)
+
 ### Selected work
 
 | Project | What I built | Stack & evidence |
@@ -38,6 +46,17 @@ I'm a **Computer Engineering graduate from Pune, India**, focused on **Python de
 - **Agri-Handshake:** collaborative team prototype using a local Hardhat network, Ethers.js and MetaMask.
 - **Axlemetry:** I implemented software using collaboratively developed formulas. Battery comparisons passed 15/22 documented checks; the discharge model remains exploratory.
 - **eBAJA Vehicle Electrical System:** electrical/control architecture, high/low-voltage interlocks, precharge sequencing, relay logic and RTDS; Proteus, CATIA and embedded C.
+
+</details>
+
+### GitHub activity
+
+<a href="https://github.com/Parthdhage?tab=repositories"><img width="760" src="./assets/activity.svg" alt="Public contribution streaks, top repository languages and recent repository updates" /></a>
+
+<details>
+<summary>Play the animated contribution snake</summary>
+
+<img width="760" src="./assets/contribution-snake.svg" alt="Animated snake tracing my public GitHub contributions" />
 
 </details>
 
