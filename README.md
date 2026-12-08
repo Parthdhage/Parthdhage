@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parthdhage/"><img src="https://img.shields.io/badge/LinkedIn-Connect-102f37?style=for-the-badge&logo=linkedin&logoColor=f2ff3d" alt="Connect on LinkedIn" /></a>
-  <a href="https://github.com/Parthdhage/Parth_Website"><img src="https://img.shields.io/badge/Portfolio-Explore-102f37?style=for-the-badge&logo=github&logoColor=f2ff3d" alt="Explore my portfolio repository" /></a>
+  <a href="https://parth-website-tau.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-102f37?style=for-the-badge&logo=github&logoColor=f2ff3d" alt="Visit my portfolio website" /></a>
   <a href="mailto:dhage.parth82@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-102f37?style=for-the-badge&logo=gmail&logoColor=f2ff3d" alt="Email Parth" /></a>
   <a href="https://github.com/Parthdhage/Parth_Website/blob/main/assets/Parth_Dhage_Master_Resume_Credentials.pdf"><img src="https://img.shields.io/badge/Resume-View-102f37?style=for-the-badge&logo=readthedocs&logoColor=f2ff3d" alt="View my resume" /></a>
 </p>
@@ -75,9 +75,9 @@ Graduated with 8.0/10 CGPA. A foundation in data structures, object-oriented pro
 
 | Credential | Issuer | Date |
 | :--- | :--- | :--- |
-| [Level 3 GenAI Prompt Engineering](https://www.linkedin.com/in/parthdhage/) | Google Cloud Arcade | Oct 2023 |
-| [Google Cloud Computing Foundations: Data, ML, and AI in Google Cloud](https://www.linkedin.com/in/parthdhage/) | Google Cloud Skills Boost | Oct 2023 |
-| [Introduction to Generative AI](https://www.linkedin.com/in/parthdhage/) | Google Cloud Skills Boost | Oct 2023 |
+| [Level 3 GenAI Prompt Engineering](https://www.skills.google/public_profiles/fb910ed5-c7d6-4f2a-8cb2-b590d1733273/badges/5792934) | Google Cloud Arcade | Oct 2023 |
+| [Google Cloud Computing Foundations: Data, ML, and AI in Google Cloud](https://www.skills.google/public_profiles/fb910ed5-c7d6-4f2a-8cb2-b590d1733273/badges/5813775) | Google Cloud Skills Boost | Oct 2023 |
+| [Introduction to Generative AI](https://www.skills.google/public_profiles/fb910ed5-c7d6-4f2a-8cb2-b590d1733273/badges/5721592) | Google Cloud Skills Boost | Oct 2023 |
 | [Prepare Data for ML APIs on Google Cloud Skill Badge](https://www.credly.com/badges/ad39464e-b84f-4efa-97a1-d566b5dea43b/public_url) | Google Cloud Skills Boost | Jun 2026 |
 | [AWS Academy Graduate - Cloud Foundations](https://www.credly.com/badges/f0708315-8a3d-40f3-8bae-10f5b20b9c99/public_url) | Amazon Web Services (AWS) | Apr 2025 |
 | [Google Cloud Computing Foundations Certificate](https://www.credly.com/badges/d6826f46-f5a3-4732-a06c-1bb833b809bd/public_url) | Google Cloud Skills Boost | Jun 2026 |
@@ -92,7 +92,7 @@ Graduated with 8.0/10 CGPA. A foundation in data structures, object-oriented pro
 | [PROMANAGE](https://github.com/Parthdhage/PROMANAGE) | Full-stack project management application with a React frontend, Express API and MongoDB persistence. |
 | [Student_Performance_Predictor](https://github.com/Parthdhage/Student_Performance_Predictor) | GPA prediction with feature engineering, regression-model comparison and a Gradient Boosting model served through Flask. |
 | [Emotion-Detection-using-text](https://github.com/Parthdhage/Emotion-Detection-using-text) | Six-class emotion detection from text using TF-IDF and XGBoost, with a Flask inference application. |
-| [Personal-Expense-Tracker](https://github.com/Parthdhage/Personal-Expense-Tracker) | PHP and MySQL expense-tracking application with expense management, reports and account profiles. |
+| [Personal-Expense-Tracker](https://github.com/Parthdhage/Personal-Expense-Tracker) | Fork of a PHP and MySQL expense-tracking application with expense management, reports and account profiles. |
 | [Teamvarcas](https://github.com/Parthdhage/Teamvarcas) | Responsive React website showcasing Team VARCAS, vehicle development, sponsors and competition milestones. |
 | [Forensic-Analysis-of-multimedia](https://github.com/Parthdhage/Forensic-Analysis-of-multimedia) | Streamlit multimedia-analysis prototype for file hashes, ffprobe metadata, video frame previews and JSON reports. |
 | [Parth_Website](https://github.com/Parthdhage/Parth_Website) | Personal Computer Engineering portfolio showcasing Python, machine learning, data tools and full-stack projects. |
