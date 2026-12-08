@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+<title id="title">Parth Dhage — Software, machine learning and data</title>
+<desc id="desc">Dark teal banner with yellow orbiting signals and animated circuit lines.</desc>
+<style>
+.signal{stroke-dasharray:12 20;animation:flow 12s linear infinite}.orbit{transform-origin:1080px 170px;animation:spin 30s linear infinite}.pulse{animation:pulse 4s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-320}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.signal,.orbit,.pulse{animation:none}}
+</style>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#edf1ed" stroke-opacity=".055"/></pattern></defs>
+<rect width="1280" height="340" rx="16" fill="#102f37"/><rect width="1280" height="340" rx="16" fill="url(#grid)"/>
+<path d="M0 286H640L700 226H1280M780 0V80L840 140H1280" fill="none" stroke="#edf1ed" stroke-opacity=".15"/>
+<path class="signal" d="M0 286H640L700 226H1280M780 0V80L840 140H1280" fill="none" stroke="#f2ff3d" stroke-width="2"/>
+<text x="64" y="70" fill="#f2ff3d" font-family="monospace" font-size="17" letter-spacing="4">COMPUTER ENGINEERING / PUNE, INDIA</text>
+<text x="60" y="164" fill="#edf1ed" font-family="Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-3">Parth Dhage.</text>
+<text x="64" y="211" fill="#bdcfcb" font-family="Arial, sans-serif" font-size="24">Software. Machine learning. Data.</text>
+<rect x="64" y="248" width="291" height="39" rx="5" fill="#f2ff3d"/><text x="83" y="274" fill="#102f37" font-family="monospace" font-size="17">BUILD · EVALUATE · ITERATE</text>
+<circle cx="1080" cy="170" r="96" fill="none" stroke="#edf1ed" stroke-opacity=".18"/><circle cx="1080" cy="170" r="67" fill="none" stroke="#f2ff3d" stroke-opacity=".5"/>
+<g class="orbit"><circle cx="1080" cy="74" r="7" fill="#f2ff3d"/><circle cx="1080" cy="266" r="5" fill="#edf1ed"/></g>
+<text x="1080" y="185" text-anchor="middle" fill="#f2ff3d" font-family="monospace" font-size="40">&lt;/&gt;</text>
+<circle class="pulse" cx="1220" cy="44" r="5" fill="#f2ff3d"/>
+</svg>
