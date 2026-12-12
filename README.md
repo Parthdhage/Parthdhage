@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/parthdhage/"><img src="https://img.shields.io/badge/LinkedIn-Connect-102f37?style=for-the-badge&logo=linkedin&logoColor=f2ff3d" alt="Connect on LinkedIn" /></a>
   <a href="https://parth-website-tau.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-102f37?style=for-the-badge&logo=github&logoColor=f2ff3d" alt="Visit my portfolio website" /></a>
   <a href="mailto:dhage.parth82@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-102f37?style=for-the-badge&logo=gmail&logoColor=f2ff3d" alt="Email Parth" /></a>
-  <a href="https://github.com/Parthdhage/Parth_Website/blob/main/assets/Parth_Dhage_Master_Resume_Credentials.pdf"><img src="https://img.shields.io/badge/Resume-View-102f37?style=for-the-badge&logo=readthedocs&logoColor=f2ff3d" alt="View my resume" /></a>
+  <a href="https://parth-website-tau.vercel.app/assets/Parth_Dhage_Master_Resume_Credentials.pdf"><img src="https://img.shields.io/badge/Master_Resume-View-102f37?style=for-the-badge&logo=readthedocs&logoColor=f2ff3d" alt="View my master resume" /></a>
 </p>
 
 ### Hello, I'm Parth 👋
@@ -24,7 +24,7 @@ I'm a **Computer Engineering graduate from Pune, India**, focused on **Python de
 - [**AI-Based Data Analyst**](https://parth-website-tau.vercel.app/projects/analyst) · See how CSV upload, profiling and aggregation fit together.
 - [**Axlemetry**](https://parth-website-tau.vercel.app/projects/axlemetry) · Explore a linked vehicle calculator and its documented checks.
 
-[Download my one-page résumé](https://parth-website-tau.vercel.app/assets/Parth_Dhage_Resume.pdf)
+[Download my master résumé](https://parth-website-tau.vercel.app/assets/Parth_Dhage_Master_Resume_Credentials.pdf)
 
 ### Selected work
 
