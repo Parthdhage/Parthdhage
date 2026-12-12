@@ -1,3 +1,4 @@
+import { calculateStreaks } from './streaks.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 
 const username = 'Parthdhage';
@@ -25,13 +26,7 @@ if (counts.length < 360) throw new Error('GitHub contribution calendar was incom
 const day = 86400000;
 const today = Date.parse(counts.at(-1)[0]);
 const year = counts.filter(([date]) => Date.parse(date) > today - 365 * day);
-let longest = 0;
-let running = 0;
-for (const [, count] of year) {
-  running = count ? running + 1 : 0;
-  longest = Math.max(longest, running);
-}
-const current = year.at(-1)[1] ? running : year.slice(0, -1).reverse().findIndex(([, count]) => !count);
+const { current, longest } = calculateStreaks(year);
 const contributionTotal = year.reduce((sum, [, count]) => sum + count, 0);
 const projects = repositories.filter(repo => !repo.fork && repo.name.toLowerCase() !== username.toLowerCase());
 const languages = new Map();

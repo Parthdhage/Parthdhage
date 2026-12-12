@@ -30,10 +30,10 @@ I'm a **Computer Engineering graduate from Pune, India**, focused on **Python de
 
 | Project | What I built | Stack & evidence |
 | :--- | :--- | :--- |
-| [**Emotion Detection**](https://github.com/Parthdhage/Emotion-Detection-using-text) | A text classification application using TF-IDF features and XGBoost, with model inference served through Flask. | Python · TF-IDF · XGBoost · Flask<br/>90% accuracy on 2,000 validation samples · macro F1 0.87 |
+| [**Emotion Detection**](https://github.com/Parthdhage/Emotion-Detection-using-text) | A text classification application using TF-IDF features and XGBoost, with model inference served through Flask. | Python · TF-IDF · XGBoost · Flask<br/>89.6% validation accuracy · macro F1 0.87<br/>88.9% test accuracy · separate 2,000-row splits |
 | [**AI-Based Data Analyst**](https://github.com/Parthdhage/AI-based-data-analyst) | A backend application for uploading CSV files, inspecting datasets, and running analytical operations. LLM-based function selection is still in development. | Python · FastAPI · Pandas · Pytest<br/>In development |
 | [**Agri-Handshake**](https://github.com/Parthdhage/Agri-Handshake) | An agricultural trading prototype with farmer and buyer roles, crop listings, bidding, smart contract escrow, and delivery verification. | React · Express · SQLite · Solidity<br/>Team prototype |
-| [**Student Performance Predictor**](https://github.com/Parthdhage/Student_Performance_Predictor) | A regression project comparing models for GPA prediction, with feature engineering and a Flask inference application. | Python · Scikit-learn · Pandas · Flask<br/>R² 0.8898 · 20% held-out test split |
+| [**Student Performance Predictor**](https://github.com/Parthdhage/Student_Performance_Predictor) | A regression project comparing models for GPA prediction, with feature engineering and a Flask inference application. | Python · Scikit-learn · Pandas · Flask<br/>R² 0.8897 · original 0–4 GPA · 479 held-out rows |
 | [**Axlemetry**](https://github.com/Parthdhage/axlemetry) · [Live ↗](https://axlemetry-baja-vehicle-calculation-made-easy.streamlit.app/) | A deployed Python/Streamlit toolkit with unit-aware inputs, linked calculations, data visualization, and JSON export. | Python · Streamlit · Pint · Altair<br/>18 calculators · documented scalar reference checks 18/18 |
 | [**Team VARCAS Website**](https://github.com/Parthdhage/Teamvarcas) · [Live ↗](https://teamvarcas.netlify.app/) | A multi-page website presenting Team VARCAS, its vehicle development, sponsors, and competition participation. | React · CSS · Responsive web<br/>Live website |
 
@@ -41,13 +41,17 @@ I'm a **Computer Engineering graduate from Pune, India**, focused on **Python de
 <summary><b>Project context & evaluation</b></summary>
 
 - **Emotion Detection:** six emotion classes; TF-IDF features, XGBoost training and Flask inference. Validation metrics describe the project's validation dataset.
-- **Student Performance Predictor:** feature engineering and regression comparison; selected Gradient Boosting model. R² and RMSE (0.6794) describe the held-out project split.
+- **Student Performance Predictor:** feature engineering and regression comparison; selected Gradient Boosting model. R² 0.8897 and RMSE 0.3020 describe 479 held-out rows on the original 0–4 GPA scale; training and inference share a fitted pipeline.
 - **AI-Based Data Analyst:** ingestion, profiling and analytical functions are implemented. Groq-based LLM function selection remains in development.
 - **Agri-Handshake:** collaborative team prototype using a local Hardhat network, Ethers.js and MetaMask.
 - **Axlemetry:** I implemented software using collaboratively developed formulas. Battery comparisons passed 15/22 documented checks; the discharge model remains exploratory.
 - **eBAJA Vehicle Electrical System:** electrical/control architecture, high/low-voltage interlocks, precharge sequencing, relay logic and RTDS; Proteus, CATIA and embedded C.
 
 </details>
+
+### Project scope and maintenance
+
+These are graduate learning projects and team prototypes. The expense tracker is an attributed upstream fork. Project READMEs describe what runs, how to test it and what remains limited. The [maintenance notes](docs/CHANGES.md) explain recent fixes; no production scale, business impact or independent battery validation is claimed.
 
 ### GitHub activity
 
@@ -113,9 +117,9 @@ Graduated with 8.0/10 CGPA. A foundation in data structures, object-oriented pro
 | [Emotion-Detection-using-text](https://github.com/Parthdhage/Emotion-Detection-using-text) | Six-class emotion detection from text using TF-IDF and XGBoost, with a Flask inference application. |
 | [Personal-Expense-Tracker](https://github.com/Parthdhage/Personal-Expense-Tracker) | Fork of a PHP and MySQL expense-tracking application with expense management, reports and account profiles. |
 | [Teamvarcas](https://github.com/Parthdhage/Teamvarcas) | Responsive React website showcasing Team VARCAS, vehicle development, sponsors and competition milestones. |
-| [Forensic-Analysis-of-multimedia](https://github.com/Parthdhage/Forensic-Analysis-of-multimedia) | Streamlit multimedia-analysis prototype for file hashes, ffprobe metadata, video frame previews and JSON reports. |
+| [Forensic-Analysis-of-multimedia](https://github.com/Parthdhage/Forensic-Analysis-of-multimedia) | Local Streamlit media-metadata inspector with chunked file hashes, ffprobe metadata, video previews and JSON reports; not a tamper detector or certified forensic tool. |
 | [Parth_Website](https://github.com/Parthdhage/Parth_Website) | Personal Computer Engineering portfolio showcasing Python, machine learning, data tools and full-stack projects. |
-| [AI-Demand-Forecasting-Operations-Intelligence-Platform](https://github.com/Parthdhage/AI-Demand-Forecasting-Operations-Intelligence-Platform) | PredictOps: an early project scaffold for a planned AI demand forecasting and operations intelligence platform. |
+| [AI-Demand-Forecasting-Operations-Intelligence-Platform](https://github.com/Parthdhage/AI-Demand-Forecasting-Operations-Intelligence-Platform) | PredictOps: a runnable moving-average demand baseline with CSV validation, a walk-forward evaluation and synthetic example data; the larger AI platform remains unimplemented. |
 | [Agri-Handshake](https://github.com/Parthdhage/Agri-Handshake) | Team-built crop trading prototype with React, Express, SQLite and Solidity escrow on a local Hardhat network. |
 | [AI-based-data-analyst](https://github.com/Parthdhage/AI-based-data-analyst) | FastAPI data-analysis backend for CSV ingestion, profiling and aggregation; LLM function selection is in development. |
 | [axlemetry](https://github.com/Parthdhage/axlemetry) | Python/Streamlit vehicle engineering toolkit with 18 calculators, unit-aware inputs, linked results, charts and JSON export. |

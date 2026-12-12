@@ -9,6 +9,8 @@ on:
     paths:
       - '.github/workflows/profile-activity.yml'
       - 'scripts/activity.mjs'
+      - 'scripts/streaks.mjs'
+      - 'scripts/streaks.test.mjs'
 
 permissions:
   contents: write
@@ -22,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Check streak calculation
+        run: node --test scripts/streaks.test.mjs
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
