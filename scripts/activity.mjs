@@ -1,3 +1,4 @@
+import { parseCalendar } from './calendar.mjs';
 import { calculateStreaks } from './streaks.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -16,13 +17,7 @@ const [repositories, calendar] = await Promise.all([
   read(`https://api.github.com/users/${username}/repos?per_page=100&sort=pushed`, 'json', process.argv[2]),
   read(`https://github.com/users/${username}/contributions`, 'text', process.argv[3]),
 ]);
-const dates = new Map([...calendar.matchAll(/data-date="(\d{4}-\d{2}-\d{2})" id="([^"]+)"/g)]
-  .map(([, date, id]) => [id, date]));
-const counts = [...calendar.matchAll(/<tool-tip[^>]+for="([^"]+)"[^>]*>\s*(No|[\d,]+) contributions? on/g)]
-  .filter(([, id]) => dates.has(id))
-  .map(([, id, number]) => [dates.get(id), number === 'No' ? 0 : Number(number.replaceAll(',', ''))])
-  .sort(([first], [second]) => first.localeCompare(second));
-if (counts.length < 360) throw new Error('GitHub contribution calendar was incomplete');
+const counts = parseCalendar(calendar);
 const day = 86400000;
 const today = Date.parse(counts.at(-1)[0]);
 const year = counts.filter(([date]) => Date.parse(date) > today - 365 * day);
